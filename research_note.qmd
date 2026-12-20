@@ -1,38 +1,70 @@
-# Research Question
+# Research Note - Yuri Irrgang
 
-Does Tagesschau, Germany's main public news outlet, cover East German states through different topics and frames than comparable West German states?
+## Research Question
 
-- **H1 (topic agenda).** Articles about East German states are more concentrated in politics, extremism and protest topics, and less in economy, culture and science, than articles about comparable West German states.
+Does *Tagesschau*, the news service of the German public broadcaster ARD, cover East German states through different topics and collective labels than West German states?
+
+- **H1 (topic agenda).** Articles about East German states are more concentrated in politics, extremism and protest topics, and less in economy, culture and science, than articles about West German states.
 - **H2 (collective label).** East German states are more often described as a bloc. Articles about them use "ostdeutsch\*" or "der Osten" far more often than articles about West German states use "westdeutsch\*" or "der Westen".
-- **H3 (election shock).** The gaps in H1 and H2 widen around the 2024 state elections in Saxony and Thuringia (1 September) and Brandenburg (22 September).
+
+Whether these gaps widen around the 2024 state elections in Saxony, Thuringia and Brandenburg is not tested here and is left for the outlook.
 
 ## Data Collection Strategy
 
-**Dataset:** [stefan-it/awesome-tagesschau](https://huggingface.co/datasets/stefan-it/awesome-tagesschau)
-
-**Time window:** 2023–2025 (coverage before 2022 is low)
-
-**Cleaning:**
-
-- Remove unnecessary variables:
-  - `images`
-  - `teaserImage`
-  - `video`
-  - `firstFrame`
-  - `brandingImage`
-  - `breakingNews`
-  - `tracking`
-- Remove duplicate values
+- **Data set:** [stefan-it/awesome-tagesschau](https://huggingface.co/datasets/stefan-it/awesome-tagesschau)
+- **Time window:** 2023–2025 (coverage before 2022 is low)
+- **Size:** [\[N\]]{style="color: red;"} domestic stories after parsing; [\[$n_E$\]]{style="color: red;"} East and [\[$n_W$\]]{style="color: red;"} West articles after state assignment
+- **Wrangling:**
+  - Remove unnecessary variables:
+    - `images`
+    - `teaserImage`
+    - `video`
+    - `firstFrame`
+    - `brandingImage`
+    - `breakingNews`
+    - `tracking`
+    - `regionalId` (only $\sim$60 values assigned)
+  - Keep stories only
+  - Drop the `ausland` ressort, keeping domestic news only
+  - Remove bylines naming the reporting regional broadcaster
+  - Remove duplicates (by `externalId`)
+- **Known biases:** only articles that can be assigned to a single state are analysed, and these are a small share of domestic coverage ([\[share\]]{style="color: red;"}); one outlet only; part of the regional coverage is supplied by the regional ARD broadcasters (e.g. MDR, rbb, BR), so differences may partly reflect who supplies the story rather than how the central newsroom covers a state.
 
 ## NLP Pipeline
 
-1. **Parsing.** Load the JSON, join the text blocks into one article text, and keep the relevant variables.
-2. **State assignment.** Use the API fields first, then match spaCy (`de_core_news_lg`) place names to states with a gazetteer.
-3. **Topic baseline.** Compare the shares of Tagesschau's own `ressort` and tags between East and West articles.
-4. **Topic model.** BERTopic with German sentence embeddings (`deepset-mxbai-embed-de-large-v1`), a fixed seed and about 30–50 topics, labelled by reading representative articles. State and place names are masked first so that topics do not form around regions.
-5. **Collective label.** Count mentions of the East and West labels per 1,000 articles about each group of states.
-6. **Hypothesis tests.** Regress topic and frame indicators on an East dummy, with month and ressort fixed effects. With only about 15 states, inference uses randomisation across states (shuffling the East label among states) instead of clustered standard errors. H3 adds an interaction of East with the July–September 2024 election window.
-7. **Figures.**
-   1. Differences in topic and frame shares between East and West, with confidence intervals
-   2. Intertopic Distance Map (BERTopic)
-   3. East/West label rates (H2)
+1. **Parsing (done).** The JSON is loaded and only stories are kept. The `content` text blocks are joined into one running text; title and teaser are kept as separate fields, and the teaser is not repeated in the text. Bylines are dropped and duplicates removed. The result has one row per article with `id`, `date` (UTC), `year`, `title`, `teaser`, `article_text`, `tags` and `ressort`.
+
+2. **State assignment.** Two sources are combined. First, editor tags naming a state or its state election (e.g. "Thüringen", "Landtagswahl Sachsen") are matched exactly against a hand-built tag-to-state mapping. Second, a gazetteer of state names, state adjectives (e.g. "sächsisch") and larger cities and districts, each mapped to its state (Appendix [\[X\]]{style="color: red;"}), is matched against the lead of each article: the topline, title and first sentence. The full text is not used for this, because a federal story that mentions a city in passing is not about that state. Only articles whose tags and lead point to exactly one state are kept, and Berlin is excluded ([\[Berlin mentions do / do not count as a second state\]]{style="color: red;"}). Coverage (share of domestic stories assigned), the number of articles per state and how many assignments come from each source are reported.
+
+3. **Pre-processing.** For the topic models, state names, place names from the gazetteer and the collective labels ("ostdeutsch\*", "westdeutsch\*", "der Osten", "der Westen") are masked, so topics do not form around regions and H1 stays separate from H2. Masking is applied to all domestic articles, since the topic model is fitted on all of them (step 4). Two inputs are then prepared from the masked text:
+   - *Lead (for embeddings):* title, teaser and the opening of the article text, up to the embedding model's 512-token limit; the rest is cut off. News articles put their topic in the lead, and this uses the model's full input budget. The share of articles longer than the limit is reported. Embeddings are computed without further cleaning, because embedding models rely on full sentences.
+   - *Full text (for word lists and LDA):* title, teaser and the full article text. German stop words are removed and rare words are dropped (terms in fewer than [\[5\]]{style="color: red;"} articles).
+
+4. **Topic model.** BERTopic with a fixed seed, using the German sentence-embedding model `mixedbread-ai/deepset-mxbai-embed-de-large-v1`. The model is fitted on all [\[N\]]{style="color: red;"} domestic articles, not only the assigned ones, so the topics are estimated on the full corpus rather than on a few hundred state articles; H1 then compares topic shares among the assigned articles only. Articles are clustered on the embeddings of the lead, while the topic word lists (c-TF-IDF) are computed from the full text, so the topics are described by the whole article.
+   - *Choosing K.* A first run uses the default settings, where HDBSCAN sets the number of topics. The topics are then reduced to [\[4–5\]]{style="color: red;"} values of K ([\[e.g. 10, 20, 30, 40, 50\]]{style="color: red;"}), and coherence ([\[$C_V$\]]{style="color: red;"}, top 10 words, full text as reference corpus) and topic diversity are computed for each. The K with the best coherence is used.
+   - *Baseline.* LDA on the full text of the same domestic corpus, with the same vocabulary and values of K, compared on coherence and topic diversity. BERTopic is preferred if it is at least as coherent, because its topics are more interpretable: the c-TF-IDF word lists are more distinctive, and each article gets one main topic, which fits the share comparison in H1.
+   - *Labelling.* Topics are labelled by reading their top words and representative articles, then grouped into the H1 categories (politics, extremism, protest, economy, culture, science, other).
+
+5. **Collective label.** In East articles, count mentions of the East labels; in West articles, count mentions of the West labels. Mentions are counted in the full, unmasked article text (title, teaser and body), since the labels often appear in background paragraphs rather than the lead. Both labels are ambiguous: "der Westen" often means the geopolitical West, and "der Osten" often means Eastern Europe or eastern Ukraine. A random sample of [\[100\]]{style="color: red;"} matches per label is hand-coded for whether it refers to East or West Germany, and the rates are adjusted by this precision.
+
+6. **Hypothesis tests.** The tests run at the state level. For each of the 15 states (Berlin excluded), compute the share of its articles in each H1 category (H1) and its own-group label rate per 1,000 articles (H2). The test statistic is the mean of the 5 East states minus the mean of the 10 West states. Inference uses an exact permutation test over all 3,003 ways of assigning the East label to 5 of the 15 states, so the smallest attainable p-value is $1/3{,}003 \approx 0.0003$. No regression or fixed effects are needed.
+
+7. **Validation.**
+   - State assignment: precision on a hand-checked random sample of [\[150\]]{style="color: red;"} assigned articles (is the article mainly about the assigned state?), reported separately for tag-based and gazetteer-based assignments
+   - Topic model: coherence and topic diversity, BERTopic vs. LDA, by K
+   - Collective label: precision of the label matches (step 5)
+
+8. **Figures** (maximum three)**.**
+   1. Coherence by K, BERTopic vs. LDA (method choice)
+   2. BERTopic intertopic distance map
+   3. East–West differences in topic-category shares, with permutation p-values (H1)
+
+9. **Tables.**
+   1. Top words per topic, with hand labels and H1 category
+   2. Collective-label rates by group, with hand-coded precision (H2)
+   3. Validation summary (state assignment, topic model, label matches)
+
+## Interpretation and Limitations
+
+- **Mechanisms to discuss:** news values (conflict and extremism are more newsworthy); the 2024 state elections and AfD results concentrating political coverage in the East; the established "der Osten" discourse in German media; who supplies the regional stories.
+- **Limitations:** assignment from tags and the lead misses articles that name their state only later in the text, and may select stories the newsroom sees as regionally salient; only a small share of domestic stories can be assigned to a single state; only 15 states, so statistical power is limited; small states (e.g. Saarland, Bremen) have few articles and noisy shares; topic results depend on the choice of K; topics are assigned from the lead only (first 512 tokens), so articles whose main theme appears later may be misassigned; one outlet only.
