@@ -697,3 +697,5 @@ Chiemgau,BY,Bayern,West,region,
 Chiemsee,BY,Bayern,West,region,
 Zugspitze,BY,Bayern,West,region,
 Berchtesgadener Land,BY,Bayern,West,region,
+Frankfurt-Hahn,RP,Rheinland-Pfalz,West,guard,guard: Hahn airport is in Rheinland-Pfalz; stops a match on Frankfurt -> Hessen
+Flughafen Hahn,RP,Rheinland-Pfalz,West,guard,guard: Hahn airport is in Rheinland-Pfalz; stops a match on Frankfurt -> Hessen

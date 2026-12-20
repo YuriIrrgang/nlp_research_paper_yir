@@ -1,0 +1,141 @@
+tag,n_articles,state,include,reason
+Berlin,103,BE,yes,Berlin: neutral
+Thüringen,86,TH,yes,
+Bayern,79,BY,yes,
+Sachsen,64,SN,yes,
+Brandenburg,64,BB,yes,
+Magdeburg,51,ST,yes,
+Solingen,50,NW,yes,
+Hamburg,41,HH,yes,
+München,37,BY,yes,
+Landtagswahl Brandenburg,35,BB,yes,
+Landtagswahl Bayern,32,BY,yes,
+Nordrhein-Westfalen,32,NW,yes,
+Landtagswahl Hessen,29,HE,yes,
+Landtagswahl Thüringen,28,TH,yes,
+Hessen,26,HE,yes,
+Bericht aus Berlin,26,BE,no,"TV programme, not a location"
+Mannheim,25,BW,yes,
+Niedersachsen,22,NI,yes,
+Bremen,21,HB,yes,
+Dresden,20,SN,yes,
+Ahrtal,19,RP,yes,
+Rheinland-Pfalz,19,RP,yes,
+Baden-Württemberg,18,BW,yes,
+Landtagswahl Sachsen,17,SN,yes,
+Saarland,15,SL,yes,
+Sachsen-Anhalt,15,ST,yes,
+Köln,14,NW,yes,
+Leipzig,10,SN,yes,
+Sylt,9,SH,yes,
+Bürgerschaftswahl Hamburg,9,HH,yes,
+Mecklenburg-Vorpommern,8,MV,yes,
+Hamburger Hafen,8,HH,yes,
+Potsdam,8,BB,yes,
+IW Köln,7,NW,no,economic institute named by its seat
+Schleswig-Holstein,6,SH,yes,
+Flughafen Frankfurt,6,HE,yes,
+Helgoland,6,SH,yes,
+Hannover,6,NI,yes,
+Leipziger Buchmesse,6,SN,yes,"venue of a national event; kept, the venue locates the article"
+Hannover Messe,5,NI,yes,"venue of a national event; kept, the venue locates the article"
+Borkum,5,NI,yes,
+Sächsische Separatisten,5,SN,yes,
+Bremen-Wahl,5,HB,yes,
+Kölner Dom,5,NW,yes,
+Frankfurt,4,HE,yes,
+Wolfsburg,4,NI,yes,
+Stuttgart,4,BW,yes,
+Stuttgart 21,4,BW,yes,
+Duisburg,4,NW,yes,
+Mainz,4,RP,yes,
+Nürnberg,3,BY,yes,
+Freiburg,3,BW,yes,
+Rügen,3,MV,yes,
+Solingen Anschlag,3,NW,yes,
+Koblenz,3,RP,yes,
+Spielwarenmesse Nürnberg,3,BY,yes,"venue of a national event; kept, the venue locates the article"
+Bonn,3,NW,yes,
+Hamburg-Wahl,3,HH,yes,
+Frankfurt am Main,2,HE,yes,
+Erfurt,2,TH,yes,
+Leverkusen,2,NW,yes,
+Chemnitz,2,SN,yes,
+Erzgebirge,2,SN,yes,
+Demo Hamburg,2,HH,yes,
+Flughafen Hamburg,2,HH,yes,
+"Fregatte ""Hessen""",2,HE,no,navy ship named after the state
+Borussia Dortmund,2,NW,no,football club
+1. FC Köln,2,NW,no,football club
+Düsseldorfer Tabelle,2,NW,no,national child-maintenance table
+Paderborn,2,NW,yes,
+Bielefeld,2,NW,yes,
+Bayer Leverkusen,2,NW,no,football club
+Freie Sachsen,2,SN,yes,
+Köln-Wahn,2,NW,yes,
+Osnabrück,2,NI,yes,
+Aachener,2,NW,yes,
+Flughafen München,2,BY,yes,
+Düsseldorf,2,NW,yes,
+Landgericht München,2,BY,yes,
+Schleswig Holstein,2,SH,yes,
+Ruhrgebiet,2,NW,yes,
+Kiel,2,SH,yes,
+Trier,2,RP,yes,
+Anschlag von Magdeburg,2,ST,yes,
+Schwerin,1,MV,yes,
+Wiesbaden,1,HE,yes,
+Freie Universität Berlin,1,BE,yes,Berlin: neutral
+Berliner Charite,1,BE,yes,Berlin: neutral
+Kaiserslautern,1,RP,yes,
+Hannover 96,1,NI,no,football club
+TU Berlin,1,BE,yes,Berlin: neutral
+OLG Dresden,1,SN,yes,
+Erzbistum Köln,1,NW,yes,
+Airport Frankfurt,1,HE,yes,
+MV Werften,1,MV,yes,
+Frankfurter Flughafen,1,HE,yes,
+Münsterland,1,NW,yes,
+Bremerhaven,1,HB,yes,
+Schwarzwald,1,BW,yes,
+Jena,1,TH,yes,
+Solinger Messer,1,NW,yes,
+OLG Düsseldorf,1,NW,yes,
+Mecklenburg Vorpommern,1,MV,yes,
+Staatsanwaltschaft Berlin,1,BE,yes,Berlin: neutral
+Heidelberg,1,BW,yes,
+Zugspitze,1,BY,yes,
+Wuppertal,1,NW,yes,
+FC Bayern München,1,BY,no,football club
+Flughafen Frankfurt-Hahn,1,RP,yes,"Hahn airport is in Rheinland-Pfalz, not Hessen"
+Universität Leipzig,1,SN,yes,
+Darmstadt,1,HE,yes,
+Berlin-Wahl,1,BE,yes,Berlin: neutral
+Hamburg Hafen,1,HH,yes,
+Kassel-Calden,1,HE,yes,
+OLG Stuttgart,1,BW,yes,
+Universität Siegen,1,NW,yes,
+Amrum,1,SH,yes,
+Rostock,1,MV,yes,
+FU Berlin,1,BE,yes,Berlin: neutral
+Oberhausen,1,NW,yes,
+Sicherheitskonferenz München,1,BY,no,international conference (also a stop phrase)
+Fortuna Düsseldorf,1,NW,no,football club
+VFL Bochum,1,NW,no,football club
+OLG München,1,BY,yes,
+Dortmund,1,NW,yes,
+Oberlandesgericht Koblenz,1,RP,yes,
+Gelsenkirchen,1,NW,yes,
+"""Islamisches Zentrum Hamburg""",1,HH,yes,
+Report Mainz,1,RP,no,ARD magazine as source
+Stadt Hamburg,1,HH,yes,
+Volkswagen Wolfsburg Automobil,1,NI,no,company named by its seat
+Salzgitter AG,1,NI,no,company named by its seat
+Hamburg Airport,1,HH,yes,
+Polizei Frankfurt,1,HE,yes,
+Aachen,1,NW,yes,
+Hessen-Wahl,1,HE,yes,
+Bayern-Wahl,1,BY,yes,
+Hamburger Michel,1,HH,yes,
+Bistum Augsburg,1,BY,yes,
+Finanzamt Berlin International,1,BE,yes,Berlin: neutral
