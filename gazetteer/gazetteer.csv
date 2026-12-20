@@ -699,3 +699,18 @@ Zugspitze,BY,Bayern,West,region,
 Berchtesgadener Land,BY,Bayern,West,region,
 Frankfurt-Hahn,RP,Rheinland-Pfalz,West,guard,guard: Hahn airport is in Rheinland-Pfalz; stops a match on Frankfurt -> Hessen
 Flughafen Hahn,RP,Rheinland-Pfalz,West,guard,guard: Hahn airport is in Rheinland-Pfalz; stops a match on Frankfurt -> Hessen
+In Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms; capitalised (sentence start)
+Aus Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms; capitalised (sentence start)
+Nach Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms; capitalised (sentence start)
+In Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms; capitalised (sentence start)
+Aus Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms; capitalised (sentence start)
+Nach Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms; capitalised (sentence start)
+In Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms; capitalised (sentence start)
+Aus Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms; capitalised (sentence start)
+Nach Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms; capitalised (sentence start)
+In Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms; capitalised (sentence start)
+Aus Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms; capitalised (sentence start)
+Nach Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms; capitalised (sentence start)
+In Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms; capitalised (sentence start)
+Aus Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms; capitalised (sentence start)
+Nach Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms; capitalised (sentence start)
