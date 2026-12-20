@@ -1,0 +1,699 @@
+term,state,state_name,group,type,note
+Baden-Württemberg,BW,Baden-Württemberg,West,state_name,
+Baden-Württembergs,BW,Baden-Württemberg,West,state_name,genitive
+Bayern,BY,Bayern,West,state_name,also FC Bayern; see stop phrases
+Bayerns,BY,Bayern,West,state_name,genitive
+Berlin,BE,Berlin,Berlin,state_name,neutral under the proposed Berlin rule
+Berlins,BE,Berlin,Berlin,state_name,genitive
+Brandenburg,BB,Brandenburg,East,state_name,also the city Brandenburg an der Havel (same state)
+Brandenburgs,BB,Brandenburg,East,state_name,genitive
+Bremen,HB,Bremen,West,state_name,city-state; also football clubs
+Bremens,HB,Bremen,West,state_name,genitive
+Hamburg,HH,Hamburg,West,state_name,city-state; also football clubs
+Hamburgs,HH,Hamburg,West,state_name,genitive
+Hessen,HE,Hessen,West,state_name,
+Hessens,HE,Hessen,West,state_name,genitive
+Mecklenburg-Vorpommern,MV,Mecklenburg-Vorpommern,East,state_name,
+Mecklenburg-Vorpommerns,MV,Mecklenburg-Vorpommern,East,state_name,genitive
+Niedersachsen,NI,Niedersachsen,West,state_name,
+Niedersachsens,NI,Niedersachsen,West,state_name,genitive
+Nordrhein-Westfalen,NW,Nordrhein-Westfalen,West,state_name,
+Nordrhein-Westfalens,NW,Nordrhein-Westfalen,West,state_name,genitive
+Rheinland-Pfalz,RP,Rheinland-Pfalz,West,state_name,
+Saarland,SL,Saarland,West,state_name,
+Saarlands,SL,Saarland,West,state_name,genitive
+Sachsen,SN,Sachsen,East,state_name,
+Sachsens,SN,Sachsen,East,state_name,genitive
+Sachsen-Anhalt,ST,Sachsen-Anhalt,East,state_name,
+Sachsen-Anhalts,ST,Sachsen-Anhalt,East,state_name,genitive
+Schleswig-Holstein,SH,Schleswig-Holstein,West,state_name,
+Schleswig-Holsteins,SH,Schleswig-Holstein,West,state_name,genitive
+Thüringen,TH,Thüringen,East,state_name,
+Thüringens,TH,Thüringen,East,state_name,genitive
+Mecklenburg,MV,Mecklenburg-Vorpommern,East,state_name,
+Mecklenburgs,MV,Mecklenburg-Vorpommern,East,state_name,genitive
+Vorpommern,MV,Mecklenburg-Vorpommern,East,state_name,
+Vorpommerns,MV,Mecklenburg-Vorpommern,East,state_name,genitive
+Württemberg,BW,Baden-Württemberg,West,state_name,
+Württembergs,BW,Baden-Württemberg,West,state_name,genitive
+Schleswig,SH,Schleswig-Holstein,West,state_name,
+Schleswigs,SH,Schleswig-Holstein,West,state_name,genitive
+Holstein,SH,Schleswig-Holstein,West,state_name,
+Holsteins,SH,Schleswig-Holstein,West,state_name,genitive
+Anhalt,ST,Sachsen-Anhalt,East,state_name,
+Anhalts,ST,Sachsen-Anhalt,East,state_name,genitive
+Westfalen,NW,Nordrhein-Westfalen,West,state_name,
+Westfalens,NW,Nordrhein-Westfalen,West,state_name,genitive
+Saarlandes,SL,Saarland,West,state_name,genitive
+NRW,NW,Nordrhein-Westfalen,West,abbreviation,match case-sensitively
+MV,MV,Mecklenburg-Vorpommern,East,abbreviation,match case-sensitively
+M-V,MV,Mecklenburg-Vorpommern,East,abbreviation,match case-sensitively
+RLP,RP,Rheinland-Pfalz,West,abbreviation,match case-sensitively
+BaWü,BW,Baden-Württemberg,West,abbreviation,match case-sensitively
+baden-württembergisch,BW,Baden-Württemberg,West,state_adjective,
+Baden-württembergisch,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+baden-württembergische,BW,Baden-Württemberg,West,state_adjective,
+Baden-württembergische,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+baden-württembergischen,BW,Baden-Württemberg,West,state_adjective,
+Baden-württembergischen,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+baden-württembergischer,BW,Baden-Württemberg,West,state_adjective,
+Baden-württembergischer,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+baden-württembergisches,BW,Baden-Württemberg,West,state_adjective,
+Baden-württembergisches,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+baden-württembergischem,BW,Baden-Württemberg,West,state_adjective,
+Baden-württembergischem,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+württembergisch,BW,Baden-Württemberg,West,state_adjective,
+Württembergisch,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+württembergische,BW,Baden-Württemberg,West,state_adjective,
+Württembergische,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+württembergischen,BW,Baden-Württemberg,West,state_adjective,
+Württembergischen,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+württembergischer,BW,Baden-Württemberg,West,state_adjective,
+Württembergischer,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+württembergisches,BW,Baden-Württemberg,West,state_adjective,
+Württembergisches,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+württembergischem,BW,Baden-Württemberg,West,state_adjective,
+Württembergischem,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+badisch,BW,Baden-Württemberg,West,state_adjective,
+Badisch,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+badische,BW,Baden-Württemberg,West,state_adjective,
+Badische,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+badischen,BW,Baden-Württemberg,West,state_adjective,
+Badischen,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+badischer,BW,Baden-Württemberg,West,state_adjective,
+Badischer,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+badisches,BW,Baden-Württemberg,West,state_adjective,
+Badisches,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+badischem,BW,Baden-Württemberg,West,state_adjective,
+Badischem,BW,Baden-Württemberg,West,state_adjective,"capitalised (proper names, sentence start)"
+bayerisch,BY,Bayern,West,state_adjective,
+Bayerisch,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+bayerische,BY,Bayern,West,state_adjective,
+Bayerische,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+bayerischen,BY,Bayern,West,state_adjective,
+Bayerischen,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+bayerischer,BY,Bayern,West,state_adjective,
+Bayerischer,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+bayerisches,BY,Bayern,West,state_adjective,
+Bayerisches,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+bayerischem,BY,Bayern,West,state_adjective,
+Bayerischem,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+brandenburgisch,BB,Brandenburg,East,state_adjective,
+Brandenburgisch,BB,Brandenburg,East,state_adjective,"capitalised (proper names, sentence start)"
+brandenburgische,BB,Brandenburg,East,state_adjective,
+Brandenburgische,BB,Brandenburg,East,state_adjective,"capitalised (proper names, sentence start)"
+brandenburgischen,BB,Brandenburg,East,state_adjective,
+Brandenburgischen,BB,Brandenburg,East,state_adjective,"capitalised (proper names, sentence start)"
+brandenburgischer,BB,Brandenburg,East,state_adjective,
+Brandenburgischer,BB,Brandenburg,East,state_adjective,"capitalised (proper names, sentence start)"
+brandenburgisches,BB,Brandenburg,East,state_adjective,
+Brandenburgisches,BB,Brandenburg,East,state_adjective,"capitalised (proper names, sentence start)"
+brandenburgischem,BB,Brandenburg,East,state_adjective,
+Brandenburgischem,BB,Brandenburg,East,state_adjective,"capitalised (proper names, sentence start)"
+bremisch,HB,Bremen,West,state_adjective,
+Bremisch,HB,Bremen,West,state_adjective,"capitalised (proper names, sentence start)"
+bremische,HB,Bremen,West,state_adjective,
+Bremische,HB,Bremen,West,state_adjective,"capitalised (proper names, sentence start)"
+bremischen,HB,Bremen,West,state_adjective,
+Bremischen,HB,Bremen,West,state_adjective,"capitalised (proper names, sentence start)"
+bremischer,HB,Bremen,West,state_adjective,
+Bremischer,HB,Bremen,West,state_adjective,"capitalised (proper names, sentence start)"
+bremisches,HB,Bremen,West,state_adjective,
+Bremisches,HB,Bremen,West,state_adjective,"capitalised (proper names, sentence start)"
+bremischem,HB,Bremen,West,state_adjective,
+Bremischem,HB,Bremen,West,state_adjective,"capitalised (proper names, sentence start)"
+hamburgisch,HH,Hamburg,West,state_adjective,
+Hamburgisch,HH,Hamburg,West,state_adjective,"capitalised (proper names, sentence start)"
+hamburgische,HH,Hamburg,West,state_adjective,
+Hamburgische,HH,Hamburg,West,state_adjective,"capitalised (proper names, sentence start)"
+hamburgischen,HH,Hamburg,West,state_adjective,
+Hamburgischen,HH,Hamburg,West,state_adjective,"capitalised (proper names, sentence start)"
+hamburgischer,HH,Hamburg,West,state_adjective,
+Hamburgischer,HH,Hamburg,West,state_adjective,"capitalised (proper names, sentence start)"
+hamburgisches,HH,Hamburg,West,state_adjective,
+Hamburgisches,HH,Hamburg,West,state_adjective,"capitalised (proper names, sentence start)"
+hamburgischem,HH,Hamburg,West,state_adjective,
+Hamburgischem,HH,Hamburg,West,state_adjective,"capitalised (proper names, sentence start)"
+hessisch,HE,Hessen,West,state_adjective,
+Hessisch,HE,Hessen,West,state_adjective,"capitalised (proper names, sentence start)"
+hessische,HE,Hessen,West,state_adjective,
+Hessische,HE,Hessen,West,state_adjective,"capitalised (proper names, sentence start)"
+hessischen,HE,Hessen,West,state_adjective,
+Hessischen,HE,Hessen,West,state_adjective,"capitalised (proper names, sentence start)"
+hessischer,HE,Hessen,West,state_adjective,
+Hessischer,HE,Hessen,West,state_adjective,"capitalised (proper names, sentence start)"
+hessisches,HE,Hessen,West,state_adjective,
+Hessisches,HE,Hessen,West,state_adjective,"capitalised (proper names, sentence start)"
+hessischem,HE,Hessen,West,state_adjective,
+Hessischem,HE,Hessen,West,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburgisch,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburgisch,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburgische,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburgische,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburgischen,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburgischen,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburgischer,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburgischer,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburgisches,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburgisches,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburgischem,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburgischem,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+vorpommersch,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Vorpommersch,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+vorpommersche,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Vorpommersche,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+vorpommerschen,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Vorpommerschen,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+vorpommerscher,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Vorpommerscher,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+vorpommersches,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Vorpommersches,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+vorpommerschem,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Vorpommerschem,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburg-vorpommersch,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburg-vorpommersch,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburg-vorpommersche,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburg-vorpommersche,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburg-vorpommerschen,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburg-vorpommerschen,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburg-vorpommerscher,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburg-vorpommerscher,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburg-vorpommersches,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburg-vorpommersches,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+mecklenburg-vorpommerschem,MV,Mecklenburg-Vorpommern,East,state_adjective,
+Mecklenburg-vorpommerschem,MV,Mecklenburg-Vorpommern,East,state_adjective,"capitalised (proper names, sentence start)"
+niedersächsisch,NI,Niedersachsen,West,state_adjective,
+Niedersächsisch,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+niedersächsische,NI,Niedersachsen,West,state_adjective,
+Niedersächsische,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+niedersächsischen,NI,Niedersachsen,West,state_adjective,
+Niedersächsischen,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+niedersächsischer,NI,Niedersachsen,West,state_adjective,
+Niedersächsischer,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+niedersächsisches,NI,Niedersachsen,West,state_adjective,
+Niedersächsisches,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+niedersächsischem,NI,Niedersachsen,West,state_adjective,
+Niedersächsischem,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+nordrhein-westfälisch,NW,Nordrhein-Westfalen,West,state_adjective,
+Nordrhein-westfälisch,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+nordrhein-westfälische,NW,Nordrhein-Westfalen,West,state_adjective,
+Nordrhein-westfälische,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+nordrhein-westfälischen,NW,Nordrhein-Westfalen,West,state_adjective,
+Nordrhein-westfälischen,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+nordrhein-westfälischer,NW,Nordrhein-Westfalen,West,state_adjective,
+Nordrhein-westfälischer,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+nordrhein-westfälisches,NW,Nordrhein-Westfalen,West,state_adjective,
+Nordrhein-westfälisches,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+nordrhein-westfälischem,NW,Nordrhein-Westfalen,West,state_adjective,
+Nordrhein-westfälischem,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+westfälisch,NW,Nordrhein-Westfalen,West,state_adjective,
+Westfälisch,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+westfälische,NW,Nordrhein-Westfalen,West,state_adjective,
+Westfälische,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+westfälischen,NW,Nordrhein-Westfalen,West,state_adjective,
+Westfälischen,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+westfälischer,NW,Nordrhein-Westfalen,West,state_adjective,
+Westfälischer,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+westfälisches,NW,Nordrhein-Westfalen,West,state_adjective,
+Westfälisches,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+westfälischem,NW,Nordrhein-Westfalen,West,state_adjective,
+Westfälischem,NW,Nordrhein-Westfalen,West,state_adjective,"capitalised (proper names, sentence start)"
+rheinland-pfälzisch,RP,Rheinland-Pfalz,West,state_adjective,
+Rheinland-pfälzisch,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+rheinland-pfälzische,RP,Rheinland-Pfalz,West,state_adjective,
+Rheinland-pfälzische,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+rheinland-pfälzischen,RP,Rheinland-Pfalz,West,state_adjective,
+Rheinland-pfälzischen,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+rheinland-pfälzischer,RP,Rheinland-Pfalz,West,state_adjective,
+Rheinland-pfälzischer,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+rheinland-pfälzisches,RP,Rheinland-Pfalz,West,state_adjective,
+Rheinland-pfälzisches,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+rheinland-pfälzischem,RP,Rheinland-Pfalz,West,state_adjective,
+Rheinland-pfälzischem,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+pfälzisch,RP,Rheinland-Pfalz,West,state_adjective,
+Pfälzisch,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+pfälzische,RP,Rheinland-Pfalz,West,state_adjective,
+Pfälzische,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+pfälzischen,RP,Rheinland-Pfalz,West,state_adjective,
+Pfälzischen,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+pfälzischer,RP,Rheinland-Pfalz,West,state_adjective,
+Pfälzischer,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+pfälzisches,RP,Rheinland-Pfalz,West,state_adjective,
+Pfälzisches,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+pfälzischem,RP,Rheinland-Pfalz,West,state_adjective,
+Pfälzischem,RP,Rheinland-Pfalz,West,state_adjective,"capitalised (proper names, sentence start)"
+saarländisch,SL,Saarland,West,state_adjective,
+Saarländisch,SL,Saarland,West,state_adjective,"capitalised (proper names, sentence start)"
+saarländische,SL,Saarland,West,state_adjective,
+Saarländische,SL,Saarland,West,state_adjective,"capitalised (proper names, sentence start)"
+saarländischen,SL,Saarland,West,state_adjective,
+Saarländischen,SL,Saarland,West,state_adjective,"capitalised (proper names, sentence start)"
+saarländischer,SL,Saarland,West,state_adjective,
+Saarländischer,SL,Saarland,West,state_adjective,"capitalised (proper names, sentence start)"
+saarländisches,SL,Saarland,West,state_adjective,
+Saarländisches,SL,Saarland,West,state_adjective,"capitalised (proper names, sentence start)"
+saarländischem,SL,Saarland,West,state_adjective,
+Saarländischem,SL,Saarland,West,state_adjective,"capitalised (proper names, sentence start)"
+sächsisch,SN,Sachsen,East,state_adjective,
+Sächsisch,SN,Sachsen,East,state_adjective,"capitalised (proper names, sentence start)"
+sächsische,SN,Sachsen,East,state_adjective,
+Sächsische,SN,Sachsen,East,state_adjective,"capitalised (proper names, sentence start)"
+sächsischen,SN,Sachsen,East,state_adjective,
+Sächsischen,SN,Sachsen,East,state_adjective,"capitalised (proper names, sentence start)"
+sächsischer,SN,Sachsen,East,state_adjective,
+Sächsischer,SN,Sachsen,East,state_adjective,"capitalised (proper names, sentence start)"
+sächsisches,SN,Sachsen,East,state_adjective,
+Sächsisches,SN,Sachsen,East,state_adjective,"capitalised (proper names, sentence start)"
+sächsischem,SN,Sachsen,East,state_adjective,
+Sächsischem,SN,Sachsen,East,state_adjective,"capitalised (proper names, sentence start)"
+sachsen-anhaltisch,ST,Sachsen-Anhalt,East,state_adjective,
+Sachsen-anhaltisch,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+sachsen-anhaltische,ST,Sachsen-Anhalt,East,state_adjective,
+Sachsen-anhaltische,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+sachsen-anhaltischen,ST,Sachsen-Anhalt,East,state_adjective,
+Sachsen-anhaltischen,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+sachsen-anhaltischer,ST,Sachsen-Anhalt,East,state_adjective,
+Sachsen-anhaltischer,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+sachsen-anhaltisches,ST,Sachsen-Anhalt,East,state_adjective,
+Sachsen-anhaltisches,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+sachsen-anhaltischem,ST,Sachsen-Anhalt,East,state_adjective,
+Sachsen-anhaltischem,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+anhaltisch,ST,Sachsen-Anhalt,East,state_adjective,
+Anhaltisch,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+anhaltische,ST,Sachsen-Anhalt,East,state_adjective,
+Anhaltische,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+anhaltischen,ST,Sachsen-Anhalt,East,state_adjective,
+Anhaltischen,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+anhaltischer,ST,Sachsen-Anhalt,East,state_adjective,
+Anhaltischer,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+anhaltisches,ST,Sachsen-Anhalt,East,state_adjective,
+Anhaltisches,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+anhaltischem,ST,Sachsen-Anhalt,East,state_adjective,
+Anhaltischem,ST,Sachsen-Anhalt,East,state_adjective,"capitalised (proper names, sentence start)"
+schleswig-holsteinisch,SH,Schleswig-Holstein,West,state_adjective,
+Schleswig-holsteinisch,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+schleswig-holsteinische,SH,Schleswig-Holstein,West,state_adjective,
+Schleswig-holsteinische,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+schleswig-holsteinischen,SH,Schleswig-Holstein,West,state_adjective,
+Schleswig-holsteinischen,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+schleswig-holsteinischer,SH,Schleswig-Holstein,West,state_adjective,
+Schleswig-holsteinischer,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+schleswig-holsteinisches,SH,Schleswig-Holstein,West,state_adjective,
+Schleswig-holsteinisches,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+schleswig-holsteinischem,SH,Schleswig-Holstein,West,state_adjective,
+Schleswig-holsteinischem,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+holsteinisch,SH,Schleswig-Holstein,West,state_adjective,
+Holsteinisch,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+holsteinische,SH,Schleswig-Holstein,West,state_adjective,
+Holsteinische,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+holsteinischen,SH,Schleswig-Holstein,West,state_adjective,
+Holsteinischen,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+holsteinischer,SH,Schleswig-Holstein,West,state_adjective,
+Holsteinischer,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+holsteinisches,SH,Schleswig-Holstein,West,state_adjective,
+Holsteinisches,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+holsteinischem,SH,Schleswig-Holstein,West,state_adjective,
+Holsteinischem,SH,Schleswig-Holstein,West,state_adjective,"capitalised (proper names, sentence start)"
+thüringisch,TH,Thüringen,East,state_adjective,
+Thüringisch,TH,Thüringen,East,state_adjective,"capitalised (proper names, sentence start)"
+thüringische,TH,Thüringen,East,state_adjective,
+Thüringische,TH,Thüringen,East,state_adjective,"capitalised (proper names, sentence start)"
+thüringischen,TH,Thüringen,East,state_adjective,
+Thüringischen,TH,Thüringen,East,state_adjective,"capitalised (proper names, sentence start)"
+thüringischer,TH,Thüringen,East,state_adjective,
+Thüringischer,TH,Thüringen,East,state_adjective,"capitalised (proper names, sentence start)"
+thüringisches,TH,Thüringen,East,state_adjective,
+Thüringisches,TH,Thüringen,East,state_adjective,"capitalised (proper names, sentence start)"
+thüringischem,TH,Thüringen,East,state_adjective,
+Thüringischem,TH,Thüringen,East,state_adjective,"capitalised (proper names, sentence start)"
+fränkisch,BY,Bayern,West,state_adjective,
+Fränkisch,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+fränkische,BY,Bayern,West,state_adjective,
+Fränkische,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+fränkischen,BY,Bayern,West,state_adjective,
+Fränkischen,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+fränkischer,BY,Bayern,West,state_adjective,
+Fränkischer,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+fränkisches,BY,Bayern,West,state_adjective,
+Fränkisches,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+fränkischem,BY,Bayern,West,state_adjective,
+Fränkischem,BY,Bayern,West,state_adjective,"capitalised (proper names, sentence start)"
+ostfriesisch,NI,Niedersachsen,West,state_adjective,
+Ostfriesisch,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+ostfriesische,NI,Niedersachsen,West,state_adjective,
+Ostfriesische,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+ostfriesischen,NI,Niedersachsen,West,state_adjective,
+Ostfriesischen,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+ostfriesischer,NI,Niedersachsen,West,state_adjective,
+Ostfriesischer,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+ostfriesisches,NI,Niedersachsen,West,state_adjective,
+Ostfriesisches,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+ostfriesischem,NI,Niedersachsen,West,state_adjective,
+Ostfriesischem,NI,Niedersachsen,West,state_adjective,"capitalised (proper names, sentence start)"
+berlinerisch,BE,Berlin,Berlin,state_adjective,
+Berlinerisch,BE,Berlin,Berlin,state_adjective,"capitalised (proper names, sentence start)"
+berlinerische,BE,Berlin,Berlin,state_adjective,
+Berlinerische,BE,Berlin,Berlin,state_adjective,"capitalised (proper names, sentence start)"
+berlinerischen,BE,Berlin,Berlin,state_adjective,
+Berlinerischen,BE,Berlin,Berlin,state_adjective,"capitalised (proper names, sentence start)"
+berlinerischer,BE,Berlin,Berlin,state_adjective,
+Berlinerischer,BE,Berlin,Berlin,state_adjective,"capitalised (proper names, sentence start)"
+berlinerisches,BE,Berlin,Berlin,state_adjective,
+Berlinerisches,BE,Berlin,Berlin,state_adjective,"capitalised (proper names, sentence start)"
+berlinerischem,BE,Berlin,Berlin,state_adjective,
+Berlinerischem,BE,Berlin,Berlin,state_adjective,"capitalised (proper names, sentence start)"
+Thüringer,TH,Thüringen,East,demonym,very common: Thüringer Landtag
+Brandenburger,BB,Brandenburg,East,demonym,mask Brandenburger Tor (Berlin)
+Hamburger,HH,Hamburg,West,demonym,
+Bremer,HB,Bremen,West,demonym,
+Saarländer,SL,Saarland,West,demonym,
+Saarländerinnen,SL,Saarland,West,demonym,
+Schleswig-Holsteiner,SH,Schleswig-Holstein,West,demonym,
+Rheinland-Pfälzer,RP,Rheinland-Pfalz,West,demonym,
+Pfälzer,RP,Rheinland-Pfalz,West,demonym,
+Mecklenburger,MV,Mecklenburg-Vorpommern,East,demonym,
+Hessinnen,HE,Hessen,West,demonym,
+Westfale,NW,Nordrhein-Westfalen,West,demonym,
+Berliner,BE,Berlin,Berlin,demonym,neutral under the proposed Berlin rule
+Stuttgart,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Stuttgarts,BW,Baden-Württemberg,West,city,genitive
+Stuttgarter,BW,Baden-Württemberg,West,city_adjective,
+Mannheim,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Mannheims,BW,Baden-Württemberg,West,city,genitive
+Mannheimer,BW,Baden-Württemberg,West,city_adjective,
+Freiburg,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Freiburgs,BW,Baden-Württemberg,West,city,genitive
+Freiburger,BW,Baden-Württemberg,West,city_adjective,
+Heidelberg,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Heidelbergs,BW,Baden-Württemberg,West,city,genitive
+Heidelberger,BW,Baden-Württemberg,West,city_adjective,
+Ulm,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Ulms,BW,Baden-Württemberg,West,city,genitive
+Ulmer,BW,Baden-Württemberg,West,city_adjective,
+Heilbronn,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Heilbronns,BW,Baden-Württemberg,West,city,genitive
+Heilbronner,BW,Baden-Württemberg,West,city_adjective,
+Pforzheim,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Pforzheims,BW,Baden-Württemberg,West,city,genitive
+Pforzheimer,BW,Baden-Württemberg,West,city_adjective,
+Reutlingen,BW,Baden-Württemberg,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Reutlingens,BW,Baden-Württemberg,West,city,genitive
+Reutlinger,BW,Baden-Württemberg,West,city_adjective,
+München,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Münchens,BY,Bayern,West,city,genitive
+Münchner,BY,Bayern,West,city_adjective,
+Münchener,BY,Bayern,West,city_adjective,
+Nürnberg,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Nürnbergs,BY,Bayern,West,city,genitive
+Nürnberger,BY,Bayern,West,city_adjective,
+Augsburg,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Augsburgs,BY,Bayern,West,city,genitive
+Augsburger,BY,Bayern,West,city_adjective,
+Regensburg,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Regensburgs,BY,Bayern,West,city,genitive
+Regensburger,BY,Bayern,West,city_adjective,
+Ingolstadt,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Ingolstadts,BY,Bayern,West,city,genitive
+Ingolstädter,BY,Bayern,West,city_adjective,
+Fürth,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Fürths,BY,Bayern,West,city,genitive
+Fürther,BY,Bayern,West,city_adjective,
+Würzburg,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Würzburgs,BY,Bayern,West,city,genitive
+Würzburger,BY,Bayern,West,city_adjective,
+Erlangen,BY,Bayern,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Erlangens,BY,Bayern,West,city,genitive
+Erlanger,BY,Bayern,West,city_adjective,
+Potsdam,BB,Brandenburg,East,city,"Großstadt (>=100,000, 31.12.2023)"
+Potsdams,BB,Brandenburg,East,city,genitive
+Potsdamer,BB,Brandenburg,East,city_adjective,
+Bremerhaven,HB,Bremen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Bremerhavens,HB,Bremen,West,city,genitive
+Bremerhavener,HB,Bremen,West,city_adjective,
+Frankfurt,HE,Hessen,West,city,"Großstadt (>=100,000, 31.12.2023); bare form = Frankfurt am Main, see guards for Frankfurt (Oder)"
+Frankfurts,HE,Hessen,West,city,genitive
+Frankfurter,HE,Hessen,West,city_adjective,
+Wiesbaden,HE,Hessen,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Wiesbadens,HE,Hessen,West,city,genitive
+Wiesbadener,HE,Hessen,West,city_adjective,
+Kassel,HE,Hessen,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Kassels,HE,Hessen,West,city,genitive
+Kasseler,HE,Hessen,West,city_adjective,
+Darmstadt,HE,Hessen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Darmstadts,HE,Hessen,West,city,genitive
+Darmstädter,HE,Hessen,West,city_adjective,
+Offenbach,HE,Hessen,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Offenbachs,HE,Hessen,West,city,genitive
+Offenbacher,HE,Hessen,West,city_adjective,
+Rostock,MV,Mecklenburg-Vorpommern,East,city,"Großstadt (>=100,000, 31.12.2023)"
+Rostocks,MV,Mecklenburg-Vorpommern,East,city,genitive
+Rostocker,MV,Mecklenburg-Vorpommern,East,city_adjective,
+Schwerin,MV,Mecklenburg-Vorpommern,East,city,"state capital (<100,000)"
+Schwerins,MV,Mecklenburg-Vorpommern,East,city,genitive
+Schweriner,MV,Mecklenburg-Vorpommern,East,city_adjective,
+Hannover,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Hannovers,NI,Niedersachsen,West,city,genitive
+Hannoveraner,NI,Niedersachsen,West,city_adjective,
+hannoversch,NI,Niedersachsen,West,city_adjective,
+hannoversche,NI,Niedersachsen,West,city_adjective,
+hannoverschen,NI,Niedersachsen,West,city_adjective,
+Hannoversche,NI,Niedersachsen,West,city_adjective,
+Hannoverschen,NI,Niedersachsen,West,city_adjective,
+Braunschweig,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Braunschweigs,NI,Niedersachsen,West,city,genitive
+Braunschweiger,NI,Niedersachsen,West,city_adjective,
+Oldenburg,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Oldenburgs,NI,Niedersachsen,West,city,genitive
+Oldenburger,NI,Niedersachsen,West,city_adjective,
+Osnabrück,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Osnabrücks,NI,Niedersachsen,West,city,genitive
+Osnabrücker,NI,Niedersachsen,West,city_adjective,
+Wolfsburg,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Wolfsburgs,NI,Niedersachsen,West,city,genitive
+Wolfsburger,NI,Niedersachsen,West,city_adjective,
+Göttingen,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Göttingens,NI,Niedersachsen,West,city,genitive
+Göttinger,NI,Niedersachsen,West,city_adjective,
+Salzgitter,NI,Niedersachsen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Salzgitters,NI,Niedersachsen,West,city,genitive
+Köln,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Kölns,NW,Nordrhein-Westfalen,West,city,genitive
+Kölner,NW,Nordrhein-Westfalen,West,city_adjective,
+Düsseldorf,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Düsseldorfs,NW,Nordrhein-Westfalen,West,city,genitive
+Düsseldorfer,NW,Nordrhein-Westfalen,West,city_adjective,
+Dortmund,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Dortmunds,NW,Nordrhein-Westfalen,West,city,genitive
+Dortmunder,NW,Nordrhein-Westfalen,West,city_adjective,
+Duisburg,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Duisburgs,NW,Nordrhein-Westfalen,West,city,genitive
+Duisburger,NW,Nordrhein-Westfalen,West,city_adjective,
+Bochum,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Bochums,NW,Nordrhein-Westfalen,West,city,genitive
+Bochumer,NW,Nordrhein-Westfalen,West,city_adjective,
+Wuppertal,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Wuppertals,NW,Nordrhein-Westfalen,West,city,genitive
+Wuppertaler,NW,Nordrhein-Westfalen,West,city_adjective,
+Bielefeld,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Bielefelds,NW,Nordrhein-Westfalen,West,city,genitive
+Bielefelder,NW,Nordrhein-Westfalen,West,city_adjective,
+Bonn,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Bonns,NW,Nordrhein-Westfalen,West,city,genitive
+Bonner,NW,Nordrhein-Westfalen,West,city_adjective,
+Mönchengladbach,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Mönchengladbachs,NW,Nordrhein-Westfalen,West,city,genitive
+Mönchengladbacher,NW,Nordrhein-Westfalen,West,city_adjective,
+Gelsenkirchen,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Gelsenkirchens,NW,Nordrhein-Westfalen,West,city,genitive
+Gelsenkirchener,NW,Nordrhein-Westfalen,West,city_adjective,
+Aachen,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Aachens,NW,Nordrhein-Westfalen,West,city,genitive
+Aachener,NW,Nordrhein-Westfalen,West,city_adjective,
+Krefeld,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Krefelds,NW,Nordrhein-Westfalen,West,city,genitive
+Krefelder,NW,Nordrhein-Westfalen,West,city_adjective,
+Oberhausen,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Oberhausens,NW,Nordrhein-Westfalen,West,city,genitive
+Oberhausener,NW,Nordrhein-Westfalen,West,city_adjective,
+Hamm,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Mülheim an der Ruhr,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Mülheimer,NW,Nordrhein-Westfalen,West,city_adjective,
+Leverkusen,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Leverkusens,NW,Nordrhein-Westfalen,West,city,genitive
+Leverkusener,NW,Nordrhein-Westfalen,West,city_adjective,
+Solingen,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Solingens,NW,Nordrhein-Westfalen,West,city,genitive
+Solinger,NW,Nordrhein-Westfalen,West,city_adjective,
+Herne,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Hernes,NW,Nordrhein-Westfalen,West,city,genitive
+Herner,NW,Nordrhein-Westfalen,West,city_adjective,
+Neuss,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Neusser,NW,Nordrhein-Westfalen,West,city_adjective,
+Paderborn,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Paderborns,NW,Nordrhein-Westfalen,West,city,genitive
+Paderborner,NW,Nordrhein-Westfalen,West,city_adjective,
+Bottrop,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Bottrops,NW,Nordrhein-Westfalen,West,city,genitive
+Bottroper,NW,Nordrhein-Westfalen,West,city_adjective,
+Recklinghausen,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Recklinghausens,NW,Nordrhein-Westfalen,West,city,genitive
+Recklinghäuser,NW,Nordrhein-Westfalen,West,city_adjective,
+Bergisch Gladbach,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Bergisch Gladbacher,NW,Nordrhein-Westfalen,West,city_adjective,
+Remscheid,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Remscheids,NW,Nordrhein-Westfalen,West,city,genitive
+Remscheider,NW,Nordrhein-Westfalen,West,city_adjective,
+Moers,NW,Nordrhein-Westfalen,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Moerser,NW,Nordrhein-Westfalen,West,city_adjective,
+Mainz,RP,Rheinland-Pfalz,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Mainzer,RP,Rheinland-Pfalz,West,city_adjective,
+Ludwigshafen,RP,Rheinland-Pfalz,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Ludwigshafens,RP,Rheinland-Pfalz,West,city,genitive
+Ludwigshafener,RP,Rheinland-Pfalz,West,city_adjective,
+Koblenz,RP,Rheinland-Pfalz,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Koblenzer,RP,Rheinland-Pfalz,West,city_adjective,
+Trier,RP,Rheinland-Pfalz,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Triers,RP,Rheinland-Pfalz,West,city,genitive
+Trierer,RP,Rheinland-Pfalz,West,city_adjective,
+Kaiserslautern,RP,Rheinland-Pfalz,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Kaiserslauterns,RP,Rheinland-Pfalz,West,city,genitive
+Kaiserslauterer,RP,Rheinland-Pfalz,West,city_adjective,
+Saarbrücken,SL,Saarland,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Saarbrückens,SL,Saarland,West,city,genitive
+Saarbrücker,SL,Saarland,West,city_adjective,
+Leipzig,SN,Sachsen,East,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Leipzigs,SN,Sachsen,East,city,genitive
+Leipziger,SN,Sachsen,East,city_adjective,
+Dresden,SN,Sachsen,East,city,"Großstadt (>=100,000, 31.12.2023)"
+Dresdens,SN,Sachsen,East,city,genitive
+Dresdner,SN,Sachsen,East,city_adjective,
+Chemnitz,SN,Sachsen,East,city,"Großstadt (>=100,000, 31.12.2023)"
+Chemnitzer,SN,Sachsen,East,city_adjective,
+Magdeburg,ST,Sachsen-Anhalt,East,city,"Großstadt (>=100,000, 31.12.2023)"
+Magdeburgs,ST,Sachsen-Anhalt,East,city,genitive
+Magdeburger,ST,Sachsen-Anhalt,East,city_adjective,
+Kiel,SH,Schleswig-Holstein,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Kiels,SH,Schleswig-Holstein,West,city,genitive
+Kieler,SH,Schleswig-Holstein,West,city_adjective,
+Lübeck,SH,Schleswig-Holstein,West,city,"Großstadt (>=100,000, 31.12.2023)"
+Lübecks,SH,Schleswig-Holstein,West,city,genitive
+Lübecker,SH,Schleswig-Holstein,West,city_adjective,
+Erfurt,TH,Thüringen,East,city,"Großstadt (>=100,000, 31.12.2023); seat of a federal court or agency, see stop phrases"
+Erfurts,TH,Thüringen,East,city,genitive
+Erfurter,TH,Thüringen,East,city_adjective,
+Jena,TH,Thüringen,East,city,"Großstadt (>=100,000, 31.12.2023)"
+Jenas,TH,Thüringen,East,city,genitive
+Jenaer,TH,Thüringen,East,city_adjective,
+Mülheim,NW,Nordrhein-Westfalen,West,city,short form
+Frankfurt am Main,HE,Hessen,West,city,
+Frankfurt/Main,HE,Hessen,West,city,
+Frankfurt (Main),HE,Hessen,West,city,
+Freiburg im Breisgau,BW,Baden-Württemberg,West,city,
+Ludwigshafen am Rhein,RP,Rheinland-Pfalz,West,city,
+Offenbach am Main,HE,Hessen,West,city,
+Halle (Saale),ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Halle/Saale,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Halle an der Saale,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+in Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+aus Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+nach Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Stadt Halle,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Hallenser,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Hallesche,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Halleschen,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+hallesche,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+halleschen,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+Halles,ST,Sachsen-Anhalt,East,city_context,Großstadt; bare 'Halle' is also the noun 'hall'; match only these forms
+in Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms
+aus Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms
+nach Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms
+Stadt Essen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms
+Essener,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms
+Essens,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Essen' is also the noun 'food'; match only these forms
+in Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+aus Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+nach Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+Stadt Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+Münsteraner,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+Münster (Westfalen),NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+Universität Münster,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Münster' is also the noun 'minster' (Ulmer Münster); match only these forms
+in Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms
+aus Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms
+nach Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms
+Stadt Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms
+Siegener,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms
+Universität Siegen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Siegen' is also the verb 'to win'; match only these forms
+in Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms
+aus Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms
+nach Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms
+Stadt Hagen,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms
+Hagener,NW,Nordrhein-Westfalen,West,city_context,Großstadt; bare 'Hagen' is also a first name and surname; match only these forms
+Frankfurt (Oder),BB,Brandenburg,East,guard,"guard: stops a match on Frankfurt -> Hessen; not a Großstadt, longest match must win"
+Frankfurt an der Oder,BB,Brandenburg,East,guard,"guard: stops a match on Frankfurt -> Hessen; not a Großstadt, longest match must win"
+Frankfurt/Oder,BB,Brandenburg,East,guard,"guard: stops a match on Frankfurt -> Hessen; not a Großstadt, longest match must win"
+Halle (Westfalen),NW,Nordrhein-Westfalen,West,guard,"guard: stops a match on Halle -> Sachsen-Anhalt; not a Großstadt, longest match must win"
+Brandenburg an der Havel,BB,Brandenburg,East,guard,"same state as the bare form; not a Großstadt, longest match must win"
+Erzgebirge,SN,Sachsen,East,region,
+Vogtland,SN,Sachsen,East,region,small part in Thüringen
+Oberlausitz,SN,Sachsen,East,region,
+Niederlausitz,BB,Brandenburg,East,region,
+Spreewald,BB,Brandenburg,East,region,
+Uckermark,BB,Brandenburg,East,region,
+Prignitz,BB,Brandenburg,East,region,
+Barnim,BB,Brandenburg,East,region,
+Havelland,BB,Brandenburg,East,region,
+Oderbruch,BB,Brandenburg,East,region,
+Altmark,ST,Sachsen-Anhalt,East,region,
+Saalekreis,ST,Sachsen-Anhalt,East,region,
+Burgenlandkreis,ST,Sachsen-Anhalt,East,region,
+Kyffhäuser,TH,Thüringen,East,region,
+Rügen,MV,Mecklenburg-Vorpommern,East,region,
+Usedom,MV,Mecklenburg-Vorpommern,East,region,
+Müritz,MV,Mecklenburg-Vorpommern,East,region,
+Hiddensee,MV,Mecklenburg-Vorpommern,East,region,
+Sylt,SH,Schleswig-Holstein,West,region,
+Föhr,SH,Schleswig-Holstein,West,region,
+Amrum,SH,Schleswig-Holstein,West,region,
+Helgoland,SH,Schleswig-Holstein,West,region,
+Fehmarn,SH,Schleswig-Holstein,West,region,
+Nordfriesland,SH,Schleswig-Holstein,West,region,
+Dithmarschen,SH,Schleswig-Holstein,West,region,
+Ostfriesland,NI,Niedersachsen,West,region,
+Emsland,NI,Niedersachsen,West,region,
+Lüneburger Heide,NI,Niedersachsen,West,region,
+Wendland,NI,Niedersachsen,West,region,
+Norderney,NI,Niedersachsen,West,region,
+Borkum,NI,Niedersachsen,West,region,
+Ruhrgebiet,NW,Nordrhein-Westfalen,West,region,
+Ruhrpott,NW,Nordrhein-Westfalen,West,region,
+Sauerland,NW,Nordrhein-Westfalen,West,region,
+Siegerland,NW,Nordrhein-Westfalen,West,region,
+Münsterland,NW,Nordrhein-Westfalen,West,region,
+Niederrhein,NW,Nordrhein-Westfalen,West,region,
+Ostwestfalen,NW,Nordrhein-Westfalen,West,region,
+Bergisches Land,NW,Nordrhein-Westfalen,West,region,
+Taunus,HE,Hessen,West,region,
+Wetterau,HE,Hessen,West,region,
+Vogelsberg,HE,Hessen,West,region,
+Rheingau,HE,Hessen,West,region,
+Pfalz,RP,Rheinland-Pfalz,West,region,
+Hunsrück,RP,Rheinland-Pfalz,West,region,
+Ahrtal,RP,Rheinland-Pfalz,West,region,
+Rheinhessen,RP,Rheinland-Pfalz,West,region,
+Westerwald,RP,Rheinland-Pfalz,West,region,small part in Hessen
+Schwarzwald,BW,Baden-Württemberg,West,region,
+Breisgau,BW,Baden-Württemberg,West,region,
+Hohenlohe,BW,Baden-Württemberg,West,region,
+Kraichgau,BW,Baden-Württemberg,West,region,
+Schwäbische Alb,BW,Baden-Württemberg,West,region,
+Oberschwaben,BW,Baden-Württemberg,West,region,
+Oberbayern,BY,Bayern,West,region,
+Niederbayern,BY,Bayern,West,region,
+Oberpfalz,BY,Bayern,West,region,
+Oberfranken,BY,Bayern,West,region,
+Mittelfranken,BY,Bayern,West,region,
+Unterfranken,BY,Bayern,West,region,
+Chiemgau,BY,Bayern,West,region,
+Chiemsee,BY,Bayern,West,region,
+Zugspitze,BY,Bayern,West,region,
+Berchtesgadener Land,BY,Bayern,West,region,
