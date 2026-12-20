@@ -13,7 +13,7 @@ Whether these gaps widen around the 2024 state elections in Saxony, Thuringia an
 
 - **Data set:** [stefan-it/awesome-tagesschau](https://huggingface.co/datasets/stefan-it/awesome-tagesschau)
 - **Time window:** 2023–2025 (coverage before 2022 is low)
-- **Size:** [\[N\]]{style="color: red;"} domestic stories after parsing; [\[$n_E$\]]{style="color: red;"} East and [\[$n_W$\]]{style="color: red;"} West articles after state assignment
+- **Size:** 18,668 domestic stories after parsing; [\[$n_E$\]]{style="color: red;"} East and [\[$n_W$\]]{style="color: red;"} West articles after state assignment
 - **Wrangling:**
   - Remove unnecessary variables:
     - `images`
@@ -32,7 +32,7 @@ Whether these gaps widen around the 2024 state elections in Saxony, Thuringia an
 
 ## NLP Pipeline
 
-1. **Parsing (done).** The JSON is loaded and only stories are kept. The `content` text blocks are joined into one running text; title and teaser are kept as separate fields, and the teaser is not repeated in the text. Bylines are dropped and duplicates removed. The result has one row per article with `id`, `date` (UTC), `year`, `title`, `teaser`, `article_text`, `tags` and `ressort`.
+1. **Parsing (done).** The JSON is loaded and only stories are kept. The `content` text blocks are joined into one running text; title and teaser are kept as separate fields, and the teaser is not repeated in the text. Bylines are dropped and duplicates removed (there are none). Articles without running text (47, mostly interactive election graphics) are dropped. The result has one row per article with `id`, `date` (UTC), `year`, `title`, `teaser`, `article_text`, `tags` and `ressort`.
 
 2. **State assignment.** Two sources are combined. First, editor tags naming a state or its state election (e.g. "Thüringen", "Landtagswahl Sachsen") are matched exactly against a hand-built tag-to-state mapping. Second, a gazetteer of state names, state adjectives (e.g. "sächsisch") and larger cities and districts, each mapped to its state (Appendix [\[X\]]{style="color: red;"}), is matched against the lead of each article: the topline, title and first sentence. The full text is not used for this, because a federal story that mentions a city in passing is not about that state. Only articles whose tags and lead point to exactly one state are kept, and Berlin is excluded ([\[Berlin mentions do / do not count as a second state\]]{style="color: red;"}). Coverage (share of domestic stories assigned), the number of articles per state and how many assignments come from each source are reported.
 
