@@ -24,6 +24,7 @@ dependencies = [
     "sentence-transformers>=6.3.0",
     # static export of Plotly figures (write_image)
     "kaleido>=1.5.2",
+    "nbformat>=5.11.1",
 ]
 
 [project.scripts]
