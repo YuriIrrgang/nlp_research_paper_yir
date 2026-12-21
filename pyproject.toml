@@ -1,13 +1,30 @@
 [project]
 name = "nlp-research-paper"
 version = "0.1.0"
-description = "Add your description here"
+description = "Tagesschau coverage of East vs West German states: topic models and collective labels"
 readme = "README.md"
 authors = [
     { name = "YuriIrrgang", email = "y@studioirrgang.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    # already used (steps 1-3)
+    "beautifulsoup4>=4.15.0",
+    "datasets>=5.1.0",
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.0",
+    "pyarrow>=26.0.0",
+    # topic models: versions from the Lab 7 requirements.txt
+    "bertopic==0.17.4",
+    "gensim==4.4.0",
+    "scikit-learn==1.9.0",
+    "spacy==3.8.14",
+    "torch==2.14.1",
+    # embeddings (installed with bertopic anyway; listed because it is called directly)
+    "sentence-transformers>=6.3.0",
+    # static export of Plotly figures (write_image)
+    "kaleido>=1.5.2",
+]
 
 [project.scripts]
 nlp-research-paper = "nlp_research_paper:main"
