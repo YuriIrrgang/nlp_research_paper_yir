@@ -1,6 +1,6 @@
 # H1 codebook: topic categories
 
-As of 21 December 2026 · Yuri Irrgang
+As of 22 December 2026 · Yuri Irrgang
 
 ## Coding rules
 
@@ -48,22 +48,27 @@ Decided by Yuri on 21 December 2026. Where a border case and a category definiti
 | AfD: ban debate | Extremism |
 | AfD classified as extremist by the Verfassungsschutz | Extremism |
 | Terrorism (any ideology) | Extremism (no separate category) |
-| Politically motivated crimes (e.g. attacks on politicians, antisemitic crimes) | Extremism |
+| Politically motivated crimes in general (e.g. attacks on politicians, statistics on politically motivated crime) | Justice (changed 22 December 2026: the articles report that most of these crimes are not attributed to right- or left-wing extremism) |
+| Antisemitic crimes | Extremism |
 | Antisemitism as a subject, not as crime | Extremism |
 | Crime, police | Justice |
-| Stock markets, banks | Finance |
+| Stock markets, banks | Finance; foreign stock markets (Wall Street, US tech shares) are foreign affairs (changed 22 December 2026: topic 2 is mostly Wall Street and US tech shares, while DAX reporting has its own topic) |
 | Energy (prices, supply, renewables) | Economy |
 | Agriculture | Economy |
-| Technology and AI | Science if it is about the development of the technology itself; finance if it is about companies, factories etc. |
-| Transport (Deutsche Bahn, Deutschlandticket, air travel) | Other; economy if it is about a case like Boeing's series of accidents |
+| Wine consumption (people drinking less wine, falling demand) | Culture (added 22 December 2026: the topic is about changing drinking habits) |
+| Technology and AI | Science if it is about the development of the technology itself; economy if it is about German companies and factories (e.g. Zeiss); foreign affairs if it is about foreign companies (e.g. Nvidia, Apple) |
+| Passenger transport (Deutsche Bahn, Deutschlandticket, e-scooters) | Other |
+| Transport companies' business (airlines, shipping) | Economy (changed 22 December 2026: about the companies' business, not about getting around) |
+| Foreign companies and foreign economies (e.g. Boeing, Temu and Shein, the Fed, the Turkish lira, Evergrande, US tariffs) | Foreign affairs (added 22 December 2026: H1's economy category is about the German economy) |
 | Strikes, wage disputes | Social policy |
 | Education (schools, PISA, apprenticeships) | Social policy |
 | Housing and rents | Social policy |
 | Floods | Climate |
 | Other weather and natural events (storms, snow, heat) | Climate |
-| Climate research (e.g. temperature records, glaciers) | Science |
+| Climate research (e.g. temperature records, glaciers) | Climate (changed 22 December 2026, was Science) |
 | Medical research (e.g. vaccines, viruses) | Health policy |
-| Bundeswehr, defence, arms industry (e.g. Rheinmetall) | Politics |
+| Bundeswehr, defence | Politics |
+| Arms industry (e.g. Rheinmetall, Taurus deliveries) | Economy (changed 22 December 2026: the articles are about production and contracts, not defence policy) |
 | History and remembrance (GDR, Nazi era) | Culture |
 | Media and public broadcasting | Culture |
 | Sport | Other |
