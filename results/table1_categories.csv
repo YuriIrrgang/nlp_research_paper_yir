@@ -1,0 +1,15 @@
+category,role,topics,articles_East,articles_West,example_topics
+Politics,H1,26,207,174,Military Service; New Government Chancellor Merz; European Elections
+Extremism,H1,5,96,160,Islamist Attacks; AfD right-wring extremist; Reichsbürger Plot
+Protest,H1,3,15,39,Farmers Protests; Fridays for Future; Protest against Right
+Economy,H1,25,41,130,Electrical Cars; Air Travel Business; Recession
+Culture,H1,6,7,18,Holocaust Remembrance Day; Oscar Nominations; News surrounding the Springer Verlag
+Science,H1,4,5,27,AI Development; Space; Invasive Species
+Finance,exploratory,12,4,26,Debt Brake; Inflation; Bank Crises
+Social policy,exploratory,15,17,56,Rental Market; Strikes; Pension
+Migration,exploratory,4,14,48,Migration Politics; German Border Controls; Federal Admission Programme for Afghanistan
+Climate,exploratory,9,21,64,Climate Protection Law; Floods; Winter Storm
+Foreign affairs,exploratory,10,4,20,Ukraine War; Israel War; US Finance
+Health policy,exploratory,8,4,36,Medical Developments; Hospital Reforms; Legalisation of Cannabis
+Justice,exploratory,7,22,28,EU Digital Rights; Criminal Statistics; Mafia Business
+Other,exploratory,10,14,113,Deutschland Ticket; E-Scooter/E-Bike Mobility; Death of Pope

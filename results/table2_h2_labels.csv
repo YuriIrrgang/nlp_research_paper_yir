@@ -1,0 +1,3 @@
+group,articles,articles_with_label_match,hand_checked,precision,articles_with_confirmed_label,share_with_confirmed_label,raw_mentions_per_1000_articles
+East,563,135,100,0.87,117,0.208,564.831
+West,1134,61,61,0.59,36,0.032,86.42

@@ -1,0 +1,13 @@
+part,measure,value,basis
+East/West assignment,"precision, both",92%,50 articles
+East/West assignment,"precision, lead only",68%,50 articles
+East/West assignment,"precision, tag only",70%,50 articles
+East/West assignment,"precision, East",79%,52 articles
+East/West assignment,"precision, West",76%,98 articles
+East/West assignment,"precision, overall (weighted by source)",79%,"150 articles, 50 per source"
+Topic model,"NPMI coherence, BERTopic / LDA (K = 160)",0.218 / 0.039,top 10 words
+Topic model,"topic diversity, BERTopic / LDA (K = 160)",0.86 / 0.87,top 10 words
+Topic model,topics after merging (K),144,16 merges by hand
+Topic model,interpretable topics,100%,"hand-coded, top words and 3 article openings"
+Label matches,"precision, East labels",87%,100 articles
+Label matches,"precision, West labels",59%,61 articles
