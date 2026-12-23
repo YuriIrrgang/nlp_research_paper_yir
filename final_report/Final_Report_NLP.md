@@ -1,3 +1,5 @@
+# The portrayal of East Germans in the German Tagesschau - Yuri Irrgang
+
 ## Introduction
 
 West Germans seem to place little importance on the origin of someone being West German or East German (Bertelsmann Stiftung, 2020). Yet, citizens of the former German Democratic Republic (GDR) and even younger generations born in the ‘New States’[^1] of the German Federal Republic see their East German origin to be of significant influence on their lives. This continued feeling of difference is reflected in the numerous statistical investigations done on Germany every year. Economically, the average per-person income in East Germany almost always lies below that in West Germany (Hans Böckler Stiftung, 2024). Socially, the population in New States has decreased by 16% in comparison to the western federal states recording a 10% increase in population (Statistisches Bundesamt, 2025).
